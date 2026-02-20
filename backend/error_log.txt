@@ -1,0 +1,12 @@
+Create Assignment Error: Incorrect datetime value: '20026-02-21' for column 'due_date' at row 1
+Stack: Error: Incorrect datetime value: '20026-02-21' for column 'due_date' at row 1
+    at PromisePool.query (C:\Users\Lenovo\Desktop\newANTIGRAVITY\backend\node_modules\mysql2\lib\promise\pool.js:36:22)
+    at exports.createAssignment (C:\Users\Lenovo\Desktop\newANTIGRAVITY\backend\controllers\assignmentController.js:44:35)
+    at Layer.handleRequest (C:\Users\Lenovo\Desktop\newANTIGRAVITY\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Lenovo\Desktop\newANTIGRAVITY\backend\node_modules\router\lib\route.js:157:13)
+    at C:\Users\Lenovo\Desktop\newANTIGRAVITY\backend\middleware\roleCheck.js:7:9
+    at Layer.handleRequest (C:\Users\Lenovo\Desktop\newANTIGRAVITY\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Lenovo\Desktop\newANTIGRAVITY\backend\node_modules\router\lib\route.js:157:13)
+    at auth (C:\Users\Lenovo\Desktop\newANTIGRAVITY\backend\middleware\auth.js:16:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Body: {"title":"form","description":"create form","due_date":"20026-02-21","max_score":"50","course_id":"2"}
