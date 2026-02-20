@@ -92,3 +92,9 @@ You can find current users in the `users` table after running the server or add 
 ---
 
 Developed with ❤️ using React, Node.js, and Tailwind CSS.
+
+
+loging admin panal
+
+email= admin@gmail.com
+password= admin
